@@ -1,0 +1,1531 @@
+{
+  "lastUpdated": "2026-02-09",
+  "federal_programs": [
+    {
+      "id": "liheap",
+      "name": "LIHEAP – Low Income Home Energy Assistance Program",
+      "shortName": "LIHEAP",
+      "type": "energy",
+      "level": "federal",
+      "description": "Helps you pay your heating and cooling bills. The government sends money directly to your utility company so your bill goes down.",
+      "simpleExplanation": "Think of it like a gift card for your energy bill. The government gives money to your electric or gas company to help pay what you owe. You don't have to pay it back — it's free help.",
+      "eligibility": {
+        "income": "Your household income must be at or below 150% of the Federal Poverty Level OR 60% of your state's median income (whichever is higher in your state).",
+        "simpleIncome": "If your family doesn't make a lot of money, you probably qualify. For example, a family of 4 making about $46,000 or less per year likely qualifies.",
+        "incomeGuidelinesFPL": {
+          "1": 22590,
+          "2": 30660,
+          "3": 38730,
+          "4": 46800,
+          "5": 54870,
+          "6": 62940,
+          "7": 71010,
+          "8": 79080
+        },
+        "citizenship": "U.S. citizens and many legal residents can apply. Some states also help undocumented families.",
+        "otherRequirements": [
+          "You must pay for your own heating or cooling (or have it included in rent)",
+          "You must live in the state where you apply"
+        ]
+      },
+      "benefits": {
+        "amount": "$200 to $1,800 per year depending on your state, income, and family size",
+        "type": "One-time grant sent directly to your utility company"
+      },
+      "howToApply": {
+        "steps": [
+          "Find your local LIHEAP office at liheapch.acf.gov",
+          "Gather your ID, proof of income (pay stubs), and a recent utility bill",
+          "Apply online, by mail, or in person at your local office",
+          "Wait about 30-60 days for a decision"
+        ],
+        "simpleSteps": "Go online or visit your local community office. Bring your ID, a pay stub, and your utility bill. Fill out the form. They'll let you know in about a month if you qualify."
+      },
+      "website": "https://www.acf.hhs.gov/ocs/low-income-home-energy-assistance-program-liheap",
+      "phone": "See your state's LIHEAP office",
+      "season": "Typically October through May (varies by state)",
+      "tags": ["heating", "cooling", "electric", "gas", "energy"]
+    },
+    {
+      "id": "lihwap",
+      "name": "LIHWAP – Low Income Household Water Assistance Program",
+      "shortName": "LIHWAP",
+      "type": "water",
+      "level": "federal",
+      "description": "Helps you pay overdue water and sewer bills so your water doesn't get shut off.",
+      "simpleExplanation": "If you're behind on your water bill and worried they'll turn off your water, this program can help pay what you owe. The money goes straight to your water company.",
+      "eligibility": {
+        "income": "Household income at or below 150% of Federal Poverty Level or 60% of state median income.",
+        "simpleIncome": "Same as LIHEAP — if your family doesn't earn a lot, you likely qualify.",
+        "incomeGuidelinesFPL": {
+          "1": 22590,
+          "2": 30660,
+          "3": 38730,
+          "4": 46800,
+          "5": 54870,
+          "6": 62940,
+          "7": 71010,
+          "8": 79080
+        },
+        "citizenship": "U.S. citizens and legal residents",
+        "otherRequirements": [
+          "You must pay your own water/sewer bill",
+          "You must have past-due water or sewer charges"
+        ]
+      },
+      "benefits": {
+        "amount": "Varies by state — can cover your entire past-due balance in some cases",
+        "type": "Payment sent directly to your water/sewer provider"
+      },
+      "howToApply": {
+        "steps": [
+          "Contact your local community action agency",
+          "Bring your ID, income proof, and water/sewer bill",
+          "Complete the application",
+          "Payment goes directly to your water company"
+        ],
+        "simpleSteps": "Call your local community help office. Bring your ID and water bill. They handle the rest."
+      },
+      "website": "https://www.acf.hhs.gov/ocs/programs/lihwap",
+      "phone": "Contact your local community action agency",
+      "season": "Year-round while funding lasts",
+      "tags": ["water", "sewer", "wastewater"]
+    },
+    {
+      "id": "wap",
+      "name": "WAP – Weatherization Assistance Program",
+      "shortName": "WAP",
+      "type": "energy_efficiency",
+      "level": "federal",
+      "description": "Free home improvements that make your house use less energy, so your bills are lower every month.",
+      "simpleExplanation": "Imagine someone comes to your house and fixes it up so it stays warmer in winter and cooler in summer — for free. That means your energy bills go down every single month, forever.",
+      "eligibility": {
+        "income": "Household income at or below 200% of Federal Poverty Level",
+        "simpleIncome": "A family of 4 making about $62,400 or less per year.",
+        "incomeGuidelinesFPL": {
+          "1": 30120,
+          "2": 40880,
+          "3": 51640,
+          "4": 62400,
+          "5": 73160,
+          "6": 83920,
+          "7": 94680,
+          "8": 105440
+        },
+        "citizenship": "U.S. citizens and legal residents",
+        "otherRequirements": [
+          "Homeowners and renters can both apply",
+          "Priority given to seniors, people with disabilities, and families with young children"
+        ]
+      },
+      "benefits": {
+        "amount": "Average of $7,669 in energy efficiency improvements per home",
+        "type": "Free home upgrades including insulation, air sealing, furnace repair, and more"
+      },
+      "howToApply": {
+        "steps": [
+          "Find your state's WAP office at energy.gov/scep/wap",
+          "Contact them to schedule an energy audit",
+          "A professional will inspect your home",
+          "They'll make improvements at no cost to you"
+        ],
+        "simpleSteps": "Call your state energy office. They send someone to check your home. Then they fix things for free to help lower your bills."
+      },
+      "website": "https://www.energy.gov/scep/wap/how-apply-weatherization-assistance",
+      "phone": "Contact your state WAP office",
+      "season": "Year-round",
+      "tags": ["energy efficiency", "weatherization", "insulation", "home improvement"]
+    },
+    {
+      "id": "lifeline",
+      "name": "Lifeline Program – Phone & Internet Discount",
+      "shortName": "Lifeline",
+      "type": "telecom",
+      "level": "federal",
+      "description": "Gives you a discount on your phone or internet bill every month.",
+      "simpleExplanation": "You get money off your phone or internet bill every single month. It's like a permanent coupon for staying connected.",
+      "eligibility": {
+        "income": "Household income at or below 135% of Federal Poverty Level, OR you participate in SNAP, Medicaid, SSI, Federal Public Housing, or Veterans Pension",
+        "simpleIncome": "If you're on food stamps, Medicaid, or SSI, you automatically qualify. Otherwise, a family of 4 making about $42,000 or less.",
+        "incomeGuidelinesFPL": {
+          "1": 20330,
+          "2": 27594,
+          "3": 34857,
+          "4": 42120,
+          "5": 49383,
+          "6": 56646,
+          "7": 63909,
+          "8": 71172
+        },
+        "citizenship": "U.S. citizens and legal residents",
+        "otherRequirements": [
+          "Only one Lifeline benefit per household",
+          "Must re-certify every year"
+        ]
+      },
+      "benefits": {
+        "amount": "$9.25 per month discount on phone or internet service",
+        "type": "Monthly discount applied to your bill"
+      },
+      "howToApply": {
+        "steps": [
+          "Apply at lifelinesupport.org or call 1-800-234-9473",
+          "Provide proof of income or program participation",
+          "Choose a participating phone or internet provider"
+        ],
+        "simpleSteps": "Go to lifelinesupport.org or call 1-800-234-9473. Show proof you're on a government program or have low income. Pick your phone/internet company."
+      },
+      "website": "https://www.lifelinesupport.org",
+      "phone": "1-800-234-9473",
+      "season": "Year-round",
+      "tags": ["phone", "internet", "telecom", "broadband"]
+    }
+  ],
+  "state_programs": {
+    "AL": {
+      "stateName": "Alabama",
+      "disconnectionProtection": {
+        "hasWinterMoratorium": false,
+        "details": "Alabama does not have a statewide winter disconnection moratorium. However, utilities must provide written notice before disconnection and cannot disconnect on weekends, holidays, or after business hours.",
+        "simpleExplanation": "Alabama doesn't stop companies from turning off your power in winter. But they have to warn you first in writing and can't do it on weekends or holidays."
+      },
+      "programs": [
+        {
+          "id": "al-liheap",
+          "name": "Alabama LIHEAP",
+          "type": "energy",
+          "description": "Energy bill help for Alabama families",
+          "simpleExplanation": "Free money to help pay your electric or gas bill in Alabama.",
+          "eligibility": {
+            "income": "At or below 150% FPL",
+            "simpleIncome": "A family of 4 making about $46,800 or less per year."
+          },
+          "benefits": "$200 - $600 depending on income and household size",
+          "howToApply": "Contact your local Community Action Agency",
+          "phone": "See local Community Action Agency",
+          "website": "https://adeca.alabama.gov/liheap/",
+          "season": "October - May"
+        }
+      ]
+    },
+    "AK": {
+      "stateName": "Alaska",
+      "disconnectionProtection": {
+        "hasWinterMoratorium": true,
+        "details": "Utilities cannot disconnect residential heating service when temperatures are below 0°F or forecast to be within 24 hours.",
+        "simpleExplanation": "If it's extremely cold outside (below 0°F), your heat can't be turned off."
+      },
+      "programs": [
+        {
+          "id": "ak-heating",
+          "name": "Alaska Heating Assistance Program",
+          "type": "energy",
+          "description": "Helps Alaskans with heating costs",
+          "simpleExplanation": "Alaska gives extra help because heating costs so much there. Free money for your heating bill.",
+          "eligibility": {
+            "income": "At or below 150% FPL",
+            "simpleIncome": "A family of 4 making about $58,500 or less (higher limits in Alaska)."
+          },
+          "benefits": "$175 - $1,000+ depending on location and fuel type",
+          "howToApply": "Apply through your local Community Action Agency or online at prior approval",
+          "phone": "1-888-814-PRIOR",
+          "website": "https://health.alaska.gov/dpa/Pages/hap/default.aspx",
+          "season": "October - May"
+        }
+      ]
+    },
+    "AZ": {
+      "stateName": "Arizona",
+      "disconnectionProtection": {
+        "hasWinterMoratorium": false,
+        "hasSummerMoratorium": true,
+        "details": "Arizona prohibits electric utility disconnections when the National Weather Service has issued an excessive heat watch, warning, or advisory for the customer's area. Utilities also cannot disconnect when temps exceed 95°F.",
+        "simpleExplanation": "When it's dangerously hot outside (over 95°F), your electric company can't shut off your power. This is super important in Arizona summers."
+      },
+      "programs": [
+        {
+          "id": "az-liheap",
+          "name": "Arizona LIHEAP",
+          "type": "energy",
+          "description": "Energy assistance for Arizona residents",
+          "simpleExplanation": "Free help paying your energy bills in Arizona.",
+          "eligibility": {
+            "income": "At or below 150% FPL",
+            "simpleIncome": "Family of 4: about $46,800 or less per year."
+          },
+          "benefits": "$200 - $800",
+          "howToApply": "Apply through your local Community Action Agency",
+          "phone": "1-800-582-5706",
+          "website": "https://des.az.gov/services/basic-needs/utility-assistance",
+          "season": "October - September"
+        },
+        {
+          "id": "az-aps-discount",
+          "name": "APS Energy Support Program",
+          "type": "energy",
+          "description": "Monthly discount on your APS electric bill",
+          "simpleExplanation": "If APS is your electric company, you can get a discount every month on your bill.",
+          "eligibility": {
+            "income": "At or below 150% FPL",
+            "simpleIncome": "Family of 4: about $46,800 or less."
+          },
+          "benefits": "Up to 25% discount on monthly electric bill",
+          "howToApply": "Call APS or apply at aps.com",
+          "phone": "1-800-582-5706",
+          "website": "https://www.aps.com",
+          "season": "Year-round"
+        }
+      ]
+    },
+    "AR": {
+      "stateName": "Arkansas",
+      "disconnectionProtection": {
+        "hasWinterMoratorium": false,
+        "details": "No statewide moratorium but utilities must give 5-day written notice before disconnection. Medical certificates can delay disconnection.",
+        "simpleExplanation": "No winter shutoff ban, but they must warn you 5 days ahead. If someone in your home is sick, a doctor's note can stop the shutoff."
+      },
+      "programs": [
+        {
+          "id": "ar-liheap",
+          "name": "Arkansas LIHEAP",
+          "type": "energy",
+          "description": "Energy bill assistance for Arkansas families",
+          "simpleExplanation": "Free money to help with your heating or cooling bill.",
+          "eligibility": {
+            "income": "At or below 60% state median income",
+            "simpleIncome": "Family of 4: about $42,000 or less per year."
+          },
+          "benefits": "$100 - $600",
+          "howToApply": "Contact your local Community Action Agency",
+          "phone": "501-682-8715",
+          "website": "https://www.adeq.state.ar.us/energy/",
+          "season": "October - March"
+        }
+      ]
+    },
+    "CA": {
+      "stateName": "California",
+      "disconnectionProtection": {
+        "hasWinterMoratorium": false,
+        "details": "No blanket winter moratorium, but California has strong protections: utilities cannot disconnect when there's an excessive heat or cold event declaration, and must offer payment plans before disconnection. Medical baseline customers have additional protections.",
+        "simpleExplanation": "California doesn't have a winter shutoff ban, but has lots of rules to protect you. If it's dangerously hot or cold, they can't shut you off. They also must offer you a payment plan first."
+      },
+      "programs": [
+        {
+          "id": "ca-care",
+          "name": "CARE – California Alternate Rates for Energy",
+          "type": "energy",
+          "description": "Monthly discount on your gas and electric bills",
+          "simpleExplanation": "You get a big discount on your PG&E, SCE, or SoCal Gas bill every single month. It's like paying less for the same energy.",
+          "eligibility": {
+            "income": "At or below 200% FPL",
+            "simpleIncome": "Family of 4: about $62,400 or less per year."
+          },
+          "benefits": "20-35% discount on monthly gas and electric bills",
+          "howToApply": "Apply through your utility company's website or call them",
+          "phone": "PG&E: 1-866-743-2273 | SCE: 1-800-798-5723",
+          "website": "https://www.cpuc.ca.gov/industries-and-topics/electrical-energy/electric-costs/care-fera-702",
+          "season": "Year-round"
+        },
+        {
+          "id": "ca-fera",
+          "name": "FERA – Family Electric Rate Assistance",
+          "type": "energy",
+          "description": "Electric bill discount for families who make a bit more than CARE limits",
+          "simpleExplanation": "If you make too much for CARE but still struggle, FERA gives you a smaller discount on your electric bill.",
+          "eligibility": {
+            "income": "Between 200% and 250% FPL, 3+ person household",
+            "simpleIncome": "Family of 4: making between $62,400 and $78,000."
+          },
+          "benefits": "18% discount on monthly electric bill",
+          "howToApply": "Apply through your electric utility",
+          "phone": "PG&E: 1-866-743-2273",
+          "website": "https://www.cpuc.ca.gov/industries-and-topics/electrical-energy/electric-costs/care-fera-702",
+          "season": "Year-round"
+        },
+        {
+          "id": "ca-liheap",
+          "name": "California LIHEAP",
+          "type": "energy",
+          "description": "One-time payment to help with energy bills",
+          "simpleExplanation": "A one-time payment to help catch up on your energy bill.",
+          "eligibility": {
+            "income": "At or below 60% state median income",
+            "simpleIncome": "Family of 4: about $52,000 or less."
+          },
+          "benefits": "$200 - $1,000",
+          "howToApply": "Apply through your local Community Action Agency or csd.ca.gov",
+          "phone": "1-866-675-6623",
+          "website": "https://www.csd.ca.gov/Pages/LIHEAP.aspx",
+          "season": "Year-round while funding lasts"
+        },
+        {
+          "id": "ca-lihwap",
+          "name": "California Water Bill Assistance (LIHWAP)",
+          "type": "water",
+          "description": "Help paying overdue water bills",
+          "simpleExplanation": "Helps pay your past-due water bill so your water stays on.",
+          "eligibility": {
+            "income": "At or below 60% state median income",
+            "simpleIncome": "Family of 4: about $52,000 or less."
+          },
+          "benefits": "Varies — can cover entire past-due balance",
+          "howToApply": "Contact your local Community Action Agency",
+          "phone": "1-866-675-6623",
+          "website": "https://www.csd.ca.gov/Pages/LIHWAP.aspx",
+          "season": "While funding lasts"
+        }
+      ]
+    },
+    "CO": {
+      "stateName": "Colorado",
+      "disconnectionProtection": {
+        "hasWinterMoratorium": true,
+        "details": "Colorado has a winter disconnection protection from November 1 through April 15 for customers who enter into a payment plan. Utilities cannot disconnect a customer who is making good-faith payments.",
+        "simpleExplanation": "From November to mid-April, your utility can't shut you off as long as you set up a payment plan and are trying to pay something."
+      },
+      "programs": [
+        {
+          "id": "co-leap",
+          "name": "LEAP – Low-Income Energy Assistance Program",
+          "type": "energy",
+          "description": "Colorado's version of LIHEAP",
+          "simpleExplanation": "Colorado's energy help program. Free money to help pay your heating bill.",
+          "eligibility": {
+            "income": "At or below 60% state median income (about 185% FPL)",
+            "simpleIncome": "Family of 4: about $66,000 or less per year."
+          },
+          "benefits": "Average benefit is $400-$500",
+          "howToApply": "Apply online at colorado.gov/cdhs/leap or call",
+          "phone": "1-866-432-8435",
+          "website": "https://cdhs.colorado.gov/leap",
+          "season": "November 1 - April 30"
+        }
+      ]
+    },
+    "CT": {
+      "stateName": "Connecticut",
+      "disconnectionProtection": {
+        "hasWinterMoratorium": true,
+        "details": "Connecticut prohibits disconnection of hardship customers from November 1 through May 1. Hardship customers include those receiving or eligible for energy assistance.",
+        "simpleExplanation": "If you're struggling financially, your utility can't shut you off from November through May."
+      },
+      "programs": [
+        {
+          "id": "ct-liheap",
+          "name": "Connecticut Energy Assistance Program (CEAP)",
+          "type": "energy",
+          "description": "Energy bill assistance for Connecticut residents",
+          "simpleExplanation": "Free money to help pay your energy bills in Connecticut.",
+          "eligibility": {
+            "income": "At or below 60% state median income",
+            "simpleIncome": "Family of 4: about $55,000 or less."
+          },
+          "benefits": "$200 - $2,700 based on income and household size",
+          "howToApply": "Apply through your local Community Action Agency",
+          "phone": "211 (dial 2-1-1)",
+          "website": "https://portal.ct.gov/DSS/Economic-Security/Winter-Heating-Assistance",
+          "season": "November - March"
+        }
+      ]
+    },
+    "DE": {
+      "stateName": "Delaware",
+      "disconnectionProtection": {
+        "hasWinterMoratorium": true,
+        "details": "Utilities cannot disconnect service November 15 through April 15 for customers who are LIHEAP eligible.",
+        "simpleExplanation": "If you qualify for LIHEAP, your utility can't shut you off from mid-November through mid-April."
+      },
+      "programs": [
+        {
+          "id": "de-liheap",
+          "name": "Delaware LIHEAP",
+          "type": "energy",
+          "description": "Heating assistance for Delaware families",
+          "simpleExplanation": "Free help paying your heating bill in Delaware.",
+          "eligibility": {
+            "income": "At or below 200% FPL",
+            "simpleIncome": "Family of 4: about $62,400 or less."
+          },
+          "benefits": "$200 - $700",
+          "howToApply": "Apply through Delaware Health and Social Services",
+          "phone": "1-800-464-4357",
+          "website": "https://dhss.delaware.gov/dhss/dss/liheap.html",
+          "season": "November - March"
+        }
+      ]
+    },
+    "FL": {
+      "stateName": "Florida",
+      "disconnectionProtection": {
+        "hasWinterMoratorium": false,
+        "details": "Florida has no statewide disconnection moratorium. Utilities must provide written notice before disconnection.",
+        "simpleExplanation": "Florida doesn't have a rule stopping shutoffs in any season. But they have to warn you before turning things off."
+      },
+      "programs": [
+        {
+          "id": "fl-liheap",
+          "name": "Florida LIHEAP",
+          "type": "energy",
+          "description": "Energy crisis assistance for Florida households",
+          "simpleExplanation": "If your power is about to be shut off or already off, Florida can help pay to keep it on or get it back.",
+          "eligibility": {
+            "income": "At or below 150% FPL",
+            "simpleIncome": "Family of 4: about $46,800 or less."
+          },
+          "benefits": "Up to $600 for home energy crisis",
+          "howToApply": "Apply through your local Community Action Agency",
+          "phone": "See local CAA",
+          "website": "https://www.floridajobs.org/community-planning-and-development/community-services/low-income-home-energy-assistance-program",
+          "season": "Year-round (cooling emphasis in summer)"
+        },
+        {
+          "id": "fl-fpl-care",
+          "name": "FPL Care to Share",
+          "type": "energy",
+          "description": "Emergency bill help for FPL customers",
+          "simpleExplanation": "If FPL is your electric company, this program can help pay an emergency bill.",
+          "eligibility": {
+            "income": "Financial hardship - contact for details",
+            "simpleIncome": "If you're struggling to pay your FPL bill."
+          },
+          "benefits": "One-time emergency payment up to $500",
+          "howToApply": "Contact FPL or United Way",
+          "phone": "211",
+          "website": "https://www.fpl.com/help/care-to-share.html",
+          "season": "Year-round while funding lasts"
+        }
+      ]
+    },
+    "GA": {
+      "stateName": "Georgia",
+      "disconnectionProtection": {
+        "hasWinterMoratorium": false,
+        "details": "No statewide moratorium. Utilities must provide advance notice. Some co-ops and municipal utilities have their own policies.",
+        "simpleExplanation": "Georgia doesn't stop winter shutoffs statewide, but they must give you notice first."
+      },
+      "programs": [
+        {
+          "id": "ga-liheap",
+          "name": "Georgia LIHEAP",
+          "type": "energy",
+          "description": "Energy bill assistance for Georgia families",
+          "simpleExplanation": "Free money to help with your energy bill in Georgia.",
+          "eligibility": {
+            "income": "At or below 60% state median income",
+            "simpleIncome": "Family of 4: about $43,000 or less."
+          },
+          "benefits": "$300 - $500",
+          "howToApply": "Apply through your county DFCS office",
+          "phone": "See local DFCS office",
+          "website": "https://dfcs.georgia.gov/liheap",
+          "season": "November - March"
+        }
+      ]
+    },
+    "HI": {
+      "stateName": "Hawaii",
+      "disconnectionProtection": {
+        "hasWinterMoratorium": false,
+        "details": "No winter moratorium (mild climate). Utilities must provide advance notice and offer payment plans.",
+        "simpleExplanation": "Hawaii doesn't have a winter shutoff ban but utilities must warn you and offer a way to pay over time."
+      },
+      "programs": [
+        {
+          "id": "hi-liheap",
+          "name": "Hawaii Energy Crisis Assistance",
+          "type": "energy",
+          "description": "Emergency energy bill help",
+          "simpleExplanation": "Emergency help if you can't pay your electric bill in Hawaii.",
+          "eligibility": {
+            "income": "At or below 150% FPL",
+            "simpleIncome": "Family of 4: about $54,000 or less (higher in Hawaii due to cost of living)."
+          },
+          "benefits": "Varies",
+          "howToApply": "Contact your local Community Action Agency",
+          "phone": "808-791-3407",
+          "website": "https://humanservices.hawaii.gov/bessd/efs/",
+          "season": "Year-round"
+        }
+      ]
+    },
+    "ID": {
+      "stateName": "Idaho",
+      "disconnectionProtection": {
+        "hasWinterMoratorium": true,
+        "details": "Utilities cannot disconnect service December 1 through February 28 for residential customers who enter into a payment arrangement.",
+        "simpleExplanation": "From December through February, your power can't be shut off if you set up a payment plan."
+      },
+      "programs": [
+        {
+          "id": "id-liheap",
+          "name": "Idaho LIHEAP",
+          "type": "energy",
+          "description": "Heating assistance for Idaho families",
+          "simpleExplanation": "Free help to pay your heating bill in Idaho.",
+          "eligibility": {
+            "income": "At or below 60% state median income",
+            "simpleIncome": "Family of 4: about $44,000 or less."
+          },
+          "benefits": "$200 - $1,000",
+          "howToApply": "Apply through your local Community Action Agency",
+          "phone": "See local agency",
+          "website": "https://healthandwelfare.idaho.gov",
+          "season": "October - March"
+        }
+      ]
+    },
+    "IL": {
+      "stateName": "Illinois",
+      "disconnectionProtection": {
+        "hasWinterMoratorium": true,
+        "details": "Illinois prohibits utility disconnections for residential customers from December 1 through March 31. Additional protections exist for low-income customers year-round.",
+        "simpleExplanation": "From December 1 to March 31, your gas and electric can't be shut off. If you're low-income, you have even more protection all year."
+      },
+      "programs": [
+        {
+          "id": "il-liheap",
+          "name": "Illinois LIHEAP",
+          "type": "energy",
+          "description": "Energy bill assistance for Illinois households",
+          "simpleExplanation": "Free money to pay your heating and electric bills in Illinois.",
+          "eligibility": {
+            "income": "At or below 60% state median income",
+            "simpleIncome": "Family of 4: about $50,000 or less."
+          },
+          "benefits": "$200 - $1,500 for heating; reconnection assistance up to $1,500",
+          "howToApply": "Apply at helpillinoisfamilies.com or through your local agency",
+          "phone": "1-833-711-0374",
+          "website": "https://dceo.illinois.gov/communityservices/utilitybillassistance.html",
+          "season": "October 1 - August 15"
+        },
+        {
+          "id": "il-pipp",
+          "name": "Illinois PIPP – Percentage of Income Payment Plan",
+          "type": "energy",
+          "description": "Makes your utility bill a fixed percentage of your income",
+          "simpleExplanation": "Instead of paying the full bill, you only pay a percentage of what you earn. If you keep paying, the rest of what you owe gets forgiven over time.",
+          "eligibility": {
+            "income": "At or below 60% state median income",
+            "simpleIncome": "Same as LIHEAP."
+          },
+          "benefits": "Bill reduced to 6% of income; arrears forgiveness",
+          "howToApply": "Apply through your LIHEAP provider",
+          "phone": "1-833-711-0374",
+          "website": "https://dceo.illinois.gov/communityservices/utilitybillassistance.html",
+          "season": "Year-round"
+        },
+        {
+          "id": "il-chicago-ubr",
+          "name": "Chicago Utility Billing Relief (UBR)",
+          "type": "water",
+          "description": "50% discount on Chicago water and sewer bills plus debt forgiveness",
+          "simpleExplanation": "If you live in Chicago, you can get half off your water bill AND they might forgive old water debt.",
+          "eligibility": {
+            "income": "Various qualifying programs",
+            "simpleIncome": "If you're on LIHEAP, SNAP, or other assistance programs."
+          },
+          "benefits": "50% off water/sewer rates plus complete debt forgiveness",
+          "howToApply": "Apply through City of Chicago",
+          "phone": "312-744-4426",
+          "website": "https://www.chicago.gov/city/en/depts/fin/supp_info/utility-billing/utility-billing-relief-program.html",
+          "season": "Year-round"
+        }
+      ]
+    },
+    "IN": {
+      "stateName": "Indiana",
+      "disconnectionProtection": {
+        "hasWinterMoratorium": true,
+        "details": "Indiana prohibits disconnection December 1 through March 15 for customers who cannot afford to pay and have applied for assistance.",
+        "simpleExplanation": "From December 1 to March 15, you can't be shut off if you've applied for help and are trying to pay."
+      },
+      "programs": [
+        {
+          "id": "in-eap",
+          "name": "Indiana Energy Assistance Program (EAP)",
+          "type": "energy",
+          "description": "Heating bill assistance for Indiana residents",
+          "simpleExplanation": "Free help paying your heating bill in Indiana.",
+          "eligibility": {
+            "income": "At or below 60% state median income",
+            "simpleIncome": "Family of 4: about $45,000 or less."
+          },
+          "benefits": "$200 - $600",
+          "howToApply": "Apply through your local Community Action Agency",
+          "phone": "See local agency",
+          "website": "https://www.in.gov/ihcda/homeowners-and-renters/energy-assistance-program/",
+          "season": "November - May"
+        }
+      ]
+    },
+    "IA": {
+      "stateName": "Iowa",
+      "disconnectionProtection": {
+        "hasWinterMoratorium": true,
+        "details": "Iowa prohibits disconnection November 1 through April 1 for eligible low-income customers.",
+        "simpleExplanation": "From November to April, low-income customers can't have their heat shut off."
+      },
+      "programs": [
+        {
+          "id": "ia-liheap",
+          "name": "Iowa LIHEAP",
+          "type": "energy",
+          "description": "Energy assistance for Iowa families",
+          "simpleExplanation": "Free help with your heating bill in Iowa.",
+          "eligibility": {
+            "income": "At or below 200% FPL",
+            "simpleIncome": "Family of 4: about $62,400 or less."
+          },
+          "benefits": "$200 - $1,000",
+          "howToApply": "Apply through your local Community Action Agency",
+          "phone": "515-281-0859",
+          "website": "https://humanrights.iowa.gov/dcaa/liheap",
+          "season": "November - April"
+        }
+      ]
+    },
+    "KS": {
+      "stateName": "Kansas",
+      "disconnectionProtection": {
+        "hasWinterMoratorium": true,
+        "details": "Kansas prohibits disconnection November 1 through March 31 for customers who enter into payment plans with their utility.",
+        "simpleExplanation": "November to March, your gas or electric can't be shut off if you set up a payment plan."
+      },
+      "programs": [
+        {
+          "id": "ks-liheap",
+          "name": "Kansas LIHEAP",
+          "type": "energy",
+          "description": "Energy bill help for Kansas families",
+          "simpleExplanation": "Free money to help pay your heating bill in Kansas.",
+          "eligibility": {
+            "income": "At or below 150% FPL",
+            "simpleIncome": "Family of 4: about $46,800 or less."
+          },
+          "benefits": "$200 - $600",
+          "howToApply": "Apply through Kansas DCF",
+          "phone": "1-800-432-0043",
+          "website": "https://www.dcf.ks.gov/services/ees/Pages/EnergyAssistance.aspx",
+          "season": "November - March"
+        }
+      ]
+    },
+    "KY": {
+      "stateName": "Kentucky",
+      "disconnectionProtection": {
+        "hasWinterMoratorium": false,
+        "details": "No statewide winter moratorium. Medical certificates and payment arrangements can delay disconnection.",
+        "simpleExplanation": "No winter ban on shutoffs, but a doctor's note or a payment plan can help prevent disconnection."
+      },
+      "programs": [
+        {
+          "id": "ky-liheap",
+          "name": "Kentucky LIHEAP (KHAP)",
+          "type": "energy",
+          "description": "Home energy assistance for Kentucky residents",
+          "simpleExplanation": "Free help with your energy bill in Kentucky.",
+          "eligibility": {
+            "income": "At or below 130% FPL",
+            "simpleIncome": "Family of 4: about $40,560 or less."
+          },
+          "benefits": "$200 - $600",
+          "howToApply": "Apply through your local Community Action Agency",
+          "phone": "See local agency",
+          "website": "https://chfraudprevention.ky.gov/Pages/Programs/LIHEAP.aspx",
+          "season": "November - March"
+        }
+      ]
+    },
+    "LA": {
+      "stateName": "Louisiana",
+      "disconnectionProtection": {
+        "hasWinterMoratorium": false,
+        "details": "No statewide moratorium. Advance notice required before disconnection.",
+        "simpleExplanation": "No ban on winter shutoffs, but they have to tell you in advance."
+      },
+      "programs": [
+        {
+          "id": "la-liheap",
+          "name": "Louisiana LIHEAP",
+          "type": "energy",
+          "description": "Energy assistance for Louisiana families",
+          "simpleExplanation": "Free help paying your energy bills in Louisiana.",
+          "eligibility": {
+            "income": "At or below 60% state median income",
+            "simpleIncome": "Family of 4: about $40,000 or less."
+          },
+          "benefits": "$100 - $400",
+          "howToApply": "Contact your local Community Action Agency",
+          "phone": "See local agency",
+          "website": "https://www.dss.louisiana.gov",
+          "season": "October - March"
+        }
+      ]
+    },
+    "MA": {
+      "stateName": "Massachusetts",
+      "disconnectionProtection": {
+        "hasWinterMoratorium": true,
+        "details": "Massachusetts has an expanded winter moratorium for 2025-2026 running from October 27, 2025, through April 1, 2026. Utilities cannot shut off heating service to residents experiencing financial hardship.",
+        "simpleExplanation": "From late October through April 1, your heat can't be turned off if you're having money trouble. Massachusetts has one of the strongest protections in the country."
+      },
+      "programs": [
+        {
+          "id": "ma-heap",
+          "name": "Massachusetts HEAP",
+          "type": "energy",
+          "description": "Heating assistance for Massachusetts families",
+          "simpleExplanation": "Free money for your heating bill in Massachusetts.",
+          "eligibility": {
+            "income": "At or below 60% state median income",
+            "simpleIncome": "Family of 4: about $62,000 or less."
+          },
+          "benefits": "$400 - $2,400",
+          "howToApply": "Apply through your local Community Action Agency or at toapply.org/MassHEAP",
+          "phone": "1-800-632-8175",
+          "website": "https://www.mass.gov/how-to/apply-for-fuel-assistance",
+          "season": "November - April"
+        },
+        {
+          "id": "ma-discount-rate",
+          "name": "Massachusetts Utility Discount Rate",
+          "type": "energy",
+          "description": "25-32% discount on electric and gas bills",
+          "simpleExplanation": "If you qualify, you get a big chunk taken off your electric and gas bill every month.",
+          "eligibility": {
+            "income": "Receive SNAP, MassHealth, or other public assistance",
+            "simpleIncome": "If you're on food stamps or Medicaid, you qualify."
+          },
+          "benefits": "25-32% discount on electric; gas discounts vary",
+          "howToApply": "Contact your utility company",
+          "phone": "See your utility bill for number",
+          "website": "https://www.mass.gov/info-details/information-on-winter-bills",
+          "season": "Year-round"
+        },
+        {
+          "id": "ma-amp",
+          "name": "Massachusetts Arrearage Management Program",
+          "type": "energy",
+          "description": "Forgives your past-due utility balance over time",
+          "simpleExplanation": "If you owe a lot on your old bills, this program forgives that debt little by little — as long as you keep paying your current bill.",
+          "eligibility": {
+            "income": "Must be on the discount rate program",
+            "simpleIncome": "If you qualify for the discount rate, you can get this too."
+          },
+          "benefits": "Past-due balance forgiven over 12 months of on-time payments",
+          "howToApply": "Contact your utility company",
+          "phone": "See your utility bill",
+          "website": "https://www.mass.gov/info-details/information-on-winter-bills",
+          "season": "Year-round"
+        }
+      ]
+    },
+    "MI": {
+      "stateName": "Michigan",
+      "disconnectionProtection": {
+        "hasWinterMoratorium": true,
+        "details": "Michigan has winter protection from November 1 through March 31 for customers who enroll in a shut-off protection plan.",
+        "simpleExplanation": "From November to March, you're protected from shutoffs if you set up a protection plan with your utility."
+      },
+      "programs": [
+        {
+          "id": "mi-liheap",
+          "name": "Michigan LIHEAP / SER",
+          "type": "energy",
+          "description": "State Emergency Relief for energy bills",
+          "simpleExplanation": "Emergency money to help pay your energy bills in Michigan.",
+          "eligibility": {
+            "income": "At or below 150% FPL",
+            "simpleIncome": "Family of 4: about $46,800 or less."
+          },
+          "benefits": "Varies by situation",
+          "howToApply": "Apply at your local DHHS office or at michigan.gov/mibridges",
+          "phone": "211",
+          "website": "https://www.michigan.gov/mdhhs",
+          "season": "Year-round"
+        }
+      ]
+    },
+    "MN": {
+      "stateName": "Minnesota",
+      "disconnectionProtection": {
+        "hasWinterMoratorium": true,
+        "details": "Minnesota has a Cold Weather Rule from October 1 through April 30 protecting residential customers who set up payment plans.",
+        "simpleExplanation": "From October to April, Minnesota's Cold Weather Rule protects you from having your heat shut off if you work out a payment plan."
+      },
+      "programs": [
+        {
+          "id": "mn-eap",
+          "name": "Minnesota Energy Assistance Program (EAP)",
+          "type": "energy",
+          "description": "Heating assistance for Minnesota families",
+          "simpleExplanation": "Free help paying your heating bill in Minnesota.",
+          "eligibility": {
+            "income": "At or below 60% state median income",
+            "simpleIncome": "Family of 4: about $54,000 or less."
+          },
+          "benefits": "$200 - $1,600",
+          "howToApply": "Apply through your local EAP provider or at mn.gov/commerce/consumers/consumer-assistance/energy-assistance/",
+          "phone": "1-800-657-3710",
+          "website": "https://mn.gov/commerce/consumers/consumer-assistance/energy-assistance/",
+          "season": "October - May"
+        }
+      ]
+    },
+    "MS": {
+      "stateName": "Mississippi",
+      "disconnectionProtection": {
+        "hasWinterMoratorium": false,
+        "details": "No statewide moratorium. Advance notice required.",
+        "simpleExplanation": "Mississippi doesn't ban winter shutoffs, but your utility must warn you first."
+      },
+      "programs": [
+        {
+          "id": "ms-liheap",
+          "name": "Mississippi LIHEAP",
+          "type": "energy",
+          "description": "Energy bill assistance",
+          "simpleExplanation": "Free money for your energy bill.",
+          "eligibility": {
+            "income": "At or below 150% FPL",
+            "simpleIncome": "Family of 4: about $46,800 or less."
+          },
+          "benefits": "$100 - $400",
+          "howToApply": "Contact your local Community Action Agency",
+          "phone": "See local agency",
+          "website": "https://www.mdhs.ms.gov/community-services/",
+          "season": "October - March"
+        }
+      ]
+    },
+    "MO": {
+      "stateName": "Missouri",
+      "disconnectionProtection": {
+        "hasWinterMoratorium": true,
+        "details": "Missouri prohibits disconnection from November 1 through March 31 when the local temperature is forecast to drop below 32°F within the next 24 hours.",
+        "simpleExplanation": "From November to March, your utility can't shut you off when it's going to be below freezing."
+      },
+      "programs": [
+        {
+          "id": "mo-liheap",
+          "name": "Missouri LIHEAP",
+          "type": "energy",
+          "description": "Energy assistance for Missouri families",
+          "simpleExplanation": "Free help paying your energy bill in Missouri.",
+          "eligibility": {
+            "income": "At or below 135% FPL",
+            "simpleIncome": "Family of 4: about $42,000 or less."
+          },
+          "benefits": "$100 - $800",
+          "howToApply": "Apply online at mydss.mo.gov or through local agency",
+          "phone": "573-751-3221",
+          "website": "https://mydss.mo.gov/utility-assistance/liheap",
+          "season": "October - May"
+        }
+      ]
+    },
+    "NE": {
+      "stateName": "Nebraska",
+      "disconnectionProtection": {
+        "hasWinterMoratorium": true,
+        "details": "Nebraska prohibits disconnection November 1 through March 31 for customers who set up payment plans.",
+        "simpleExplanation": "Your heat can't be shut off from November to March if you've arranged a payment plan."
+      },
+      "programs": [
+        {
+          "id": "ne-liheap",
+          "name": "Nebraska LIHEAP",
+          "type": "energy",
+          "description": "Energy bill assistance",
+          "simpleExplanation": "Free help to pay your heating bill.",
+          "eligibility": {
+            "income": "At or below 130% FPL",
+            "simpleIncome": "Family of 4: about $40,560 or less."
+          },
+          "benefits": "$200 - $800",
+          "howToApply": "Apply through your local Community Action Agency",
+          "phone": "See local agency",
+          "website": "https://dhhs.ne.gov/Pages/Energy-Assistance.aspx",
+          "season": "October - March"
+        }
+      ]
+    },
+    "NV": {
+      "stateName": "Nevada",
+      "disconnectionProtection": {
+        "hasWinterMoratorium": false,
+        "details": "No statewide moratorium. Utilities must provide notice and offer payment arrangements.",
+        "simpleExplanation": "No winter shutoff ban, but they must warn you and offer a way to pay over time."
+      },
+      "programs": [
+        {
+          "id": "nv-eap",
+          "name": "Nevada Energy Assistance Program",
+          "type": "energy",
+          "description": "Energy bill help for Nevada residents",
+          "simpleExplanation": "Free help paying your energy bills in Nevada.",
+          "eligibility": {
+            "income": "At or below 150% FPL",
+            "simpleIncome": "Family of 4: about $46,800 or less."
+          },
+          "benefits": "$200 - $600",
+          "howToApply": "Apply through your local office",
+          "phone": "See local agency",
+          "website": "https://dwss.nv.gov",
+          "season": "October - April"
+        }
+      ]
+    },
+    "NJ": {
+      "stateName": "New Jersey",
+      "disconnectionProtection": {
+        "hasWinterMoratorium": true,
+        "details": "New Jersey's Winter Termination Program runs November 15 through March 15, preventing disconnection of electric, gas, water, and sewer services for eligible low-income customers.",
+        "simpleExplanation": "From mid-November to mid-March, if you're low-income, your electric, gas, AND water can't be shut off. New Jersey is one of the few states that protects water too!"
+      },
+      "programs": [
+        {
+          "id": "nj-liheap",
+          "name": "New Jersey LIHEAP",
+          "type": "energy",
+          "description": "Heating assistance for NJ families",
+          "simpleExplanation": "Free money to help pay your heating bill in New Jersey.",
+          "eligibility": {
+            "income": "At or below 60% state median income",
+            "simpleIncome": "Family of 4: about $58,000 or less."
+          },
+          "benefits": "$200 - $1,000",
+          "howToApply": "Apply through your county welfare office",
+          "phone": "1-800-510-3102",
+          "website": "https://www.nj.gov/dca/divisions/dhcr/offices/hea.html",
+          "season": "October - March"
+        },
+        {
+          "id": "nj-usf",
+          "name": "NJ Universal Service Fund (USF)",
+          "type": "energy",
+          "description": "Monthly credit on your utility bill",
+          "simpleExplanation": "A discount on your electric and gas bill every single month.",
+          "eligibility": {
+            "income": "At or below 60% state median income",
+            "simpleIncome": "Family of 4: about $58,000 or less."
+          },
+          "benefits": "$20 - $200 monthly credit",
+          "howToApply": "Apply through NJ SHARES or your utility",
+          "phone": "1-866-657-4273",
+          "website": "https://www.njshares.org",
+          "season": "Year-round"
+        },
+        {
+          "id": "nj-lihwap",
+          "name": "New Jersey LIHWAP",
+          "type": "water",
+          "description": "Water and sewer bill debt relief",
+          "simpleExplanation": "Help paying your overdue water and sewer bills in New Jersey.",
+          "eligibility": {
+            "income": "At or below 60% state median income",
+            "simpleIncome": "Family of 4: about $58,000 or less."
+          },
+          "benefits": "Covers past-due water and sewer charges",
+          "howToApply": "Apply at NJ DCA Service Portal",
+          "phone": "1-800-510-3102",
+          "website": "https://www.nj.gov/dca/dhcr/offices/lihwap_faq.shtml",
+          "season": "While funding lasts"
+        }
+      ]
+    },
+    "NM": {
+      "stateName": "New Mexico",
+      "disconnectionProtection": {
+        "hasWinterMoratorium": true,
+        "details": "New Mexico prohibits disconnection November 15 through March 15 for residential customers who cannot pay.",
+        "simpleExplanation": "From mid-November to mid-March, your utility can't shut you off if you can't afford to pay."
+      },
+      "programs": [
+        {
+          "id": "nm-liheap",
+          "name": "New Mexico LIHEAP",
+          "type": "energy",
+          "description": "Energy assistance for New Mexico families",
+          "simpleExplanation": "Free help with energy bills.",
+          "eligibility": {
+            "income": "At or below 150% FPL",
+            "simpleIncome": "Family of 4: about $46,800 or less."
+          },
+          "benefits": "$200 - $600",
+          "howToApply": "Apply through local office",
+          "phone": "1-800-283-4465",
+          "website": "https://www.hsd.state.nm.us/liheap/",
+          "season": "October - March"
+        }
+      ]
+    },
+    "NY": {
+      "stateName": "New York",
+      "disconnectionProtection": {
+        "hasWinterMoratorium": true,
+        "details": "New York's Home Energy Fair Practices Act (HEFPA) protects customers November 1 through April 15. Utilities cannot disconnect heating service during this period for customers who are unable to pay.",
+        "simpleExplanation": "From November 1 to April 15, your heat can't be turned off if you can't pay. New York has very strong protections for keeping your heat on."
+      },
+      "programs": [
+        {
+          "id": "ny-heap",
+          "name": "New York HEAP",
+          "type": "energy",
+          "description": "Home Energy Assistance for New York residents",
+          "simpleExplanation": "Free money to help with your heating bill in New York.",
+          "eligibility": {
+            "income": "At or below 60% state median income",
+            "simpleIncome": "Family of 4: about $57,000 or less."
+          },
+          "benefits": "$350 - $700+ for regular benefits; emergency benefits available",
+          "howToApply": "Apply at your local Department of Social Services or at myBenefits.ny.gov",
+          "phone": "1-800-342-3009",
+          "website": "https://otda.ny.gov/programs/heap/",
+          "season": "November - March"
+        },
+        {
+          "id": "ny-eap",
+          "name": "NY Utility Energy Affordability Programs",
+          "type": "energy",
+          "description": "Monthly discounts and arrears forgiveness from your utility",
+          "simpleExplanation": "Your utility company gives you a discount every month AND can forgive old debt. Con Edison, National Grid, and other utilities all have these programs.",
+          "eligibility": {
+            "income": "Enrolled in HEAP or other public assistance",
+            "simpleIncome": "If you get HEAP, SNAP, or Medicaid, you qualify."
+          },
+          "benefits": "Monthly bill credits plus arrears forgiveness",
+          "howToApply": "Contact your utility company",
+          "phone": "Con Ed: 1-800-752-6633 | Nat'l Grid: 1-800-642-4272",
+          "website": "https://www.utilityassistance.org/ny/",
+          "season": "Year-round"
+        },
+        {
+          "id": "ny-empower",
+          "name": "EmPower+ New York",
+          "type": "energy_efficiency",
+          "description": "Free energy efficiency improvements for your home",
+          "simpleExplanation": "Free upgrades to your home — new insulation, LED lights, even new appliances — to make your bills lower.",
+          "eligibility": {
+            "income": "At or below 60% state median income",
+            "simpleIncome": "Family of 4: about $57,000 or less."
+          },
+          "benefits": "Free insulation, air sealing, ENERGY STAR appliances, LED lighting",
+          "howToApply": "Apply through NYSERDA at nyserda.ny.gov",
+          "phone": "1-866-697-3732",
+          "website": "https://www.nyserda.ny.gov/All-Programs/EmPower-New-York-Program",
+          "season": "Year-round"
+        }
+      ]
+    },
+    "NC": {
+      "stateName": "North Carolina",
+      "disconnectionProtection": {
+        "hasWinterMoratorium": false,
+        "details": "No statewide moratorium. Utilities must provide advance notice and cannot disconnect on weekends or holidays.",
+        "simpleExplanation": "No winter shutoff ban, but they must warn you first and can't do it on weekends."
+      },
+      "programs": [
+        {
+          "id": "nc-liheap",
+          "name": "North Carolina LIHEAP",
+          "type": "energy",
+          "description": "Energy bill assistance",
+          "simpleExplanation": "Free help with your energy bill in North Carolina.",
+          "eligibility": {
+            "income": "At or below 130% FPL",
+            "simpleIncome": "Family of 4: about $40,560 or less."
+          },
+          "benefits": "$200 - $500",
+          "howToApply": "Apply at your county Department of Social Services",
+          "phone": "See local DSS office",
+          "website": "https://www.ncdhhs.gov/divisions/social-services/energy-assistance",
+          "season": "December - March"
+        }
+      ]
+    },
+    "OH": {
+      "stateName": "Ohio",
+      "disconnectionProtection": {
+        "hasWinterMoratorium": true,
+        "details": "Ohio's Winter Reconnect Order operates October 1 through April 15, allowing disconnected customers to pay $175 plus a medical certificate or PIPP enrollment to get reconnected.",
+        "simpleExplanation": "If your power or gas got shut off, from October to April you can get reconnected for just $175 if you sign up for a payment plan."
+      },
+      "programs": [
+        {
+          "id": "oh-heap",
+          "name": "Ohio HEAP",
+          "type": "energy",
+          "description": "Home energy assistance for Ohio families",
+          "simpleExplanation": "Free money for your heating bill in Ohio.",
+          "eligibility": {
+            "income": "At or below 175% FPL",
+            "simpleIncome": "Family of 4: about $54,600 or less."
+          },
+          "benefits": "$200 - $800",
+          "howToApply": "Apply at energyhelp.ohio.gov",
+          "phone": "1-800-282-0880",
+          "website": "https://energyhelp.ohio.gov",
+          "season": "October - May"
+        },
+        {
+          "id": "oh-pipp",
+          "name": "Ohio PIPP Plus",
+          "type": "energy",
+          "description": "Percentage of Income Payment Plan",
+          "simpleExplanation": "You only pay a percentage of your income for energy bills. Pay on time and your old debt gets forgiven.",
+          "eligibility": {
+            "income": "At or below 150% FPL",
+            "simpleIncome": "Family of 4: about $46,800 or less."
+          },
+          "benefits": "Bill capped at 6% (electric) or 10% (gas) of income; arrears forgiveness",
+          "howToApply": "Apply at energyhelp.ohio.gov",
+          "phone": "1-800-282-0880",
+          "website": "https://energyhelp.ohio.gov",
+          "season": "Year-round"
+        }
+      ]
+    },
+    "OR": {
+      "stateName": "Oregon",
+      "disconnectionProtection": {
+        "hasWinterMoratorium": true,
+        "details": "Oregon has temporary disconnection moratoriums for low-income customers enrolled in bill discount programs. Advocates are pushing to make this permanent and extend through April 2026.",
+        "simpleExplanation": "If you're in Oregon's bill discount program, you're protected from shutoffs. Advocates are working to make this stronger."
+      },
+      "programs": [
+        {
+          "id": "or-oeap",
+          "name": "Oregon Energy Assistance Program (OEAP)",
+          "type": "energy",
+          "description": "Energy bill assistance for Oregon residents",
+          "simpleExplanation": "Free help paying your energy bill in Oregon.",
+          "eligibility": {
+            "income": "At or below 60% state median income",
+            "simpleIncome": "Family of 4: about $48,000 or less."
+          },
+          "benefits": "$200 - $1,000",
+          "howToApply": "Apply through your local Community Action Agency",
+          "phone": "211",
+          "website": "https://www.oregon.gov/ohcs/energy-weatherization",
+          "season": "October - May"
+        }
+      ]
+    },
+    "PA": {
+      "stateName": "Pennsylvania",
+      "disconnectionProtection": {
+        "hasWinterMoratorium": true,
+        "details": "Pennsylvania prohibits disconnection from December 1 through March 31 for customers who are unable to pay and whose income is below 250% FPL. For low-income customers (below 150% FPL), protections are even stronger year-round.",
+        "simpleExplanation": "From December through March, if your income is modest, your utility can't shut you off. If you're very low-income, you have protection all year long."
+      },
+      "programs": [
+        {
+          "id": "pa-liheap",
+          "name": "Pennsylvania LIHEAP",
+          "type": "energy",
+          "description": "Cash grants for heating bills",
+          "simpleExplanation": "A cash grant (free money) sent to your heating company to help pay your bill. You never have to pay it back.",
+          "eligibility": {
+            "income": "At or below 150% FPL plus deductions",
+            "simpleIncome": "Family of 4: about $46,800 or less."
+          },
+          "benefits": "$200 - $1,000 for regular grants; crisis grants also available",
+          "howToApply": "Apply online at COMPASS (compass.state.pa.us) or at your County Assistance Office",
+          "phone": "See your County Assistance Office",
+          "website": "https://www.pa.gov/agencies/dhs/resources/liheap",
+          "season": "December - April"
+        },
+        {
+          "id": "pa-lihwap",
+          "name": "Pennsylvania LIHWAP",
+          "type": "water",
+          "description": "Water bill assistance",
+          "simpleExplanation": "Help paying your overdue water and sewer bills in PA.",
+          "eligibility": {
+            "income": "At or below 150% FPL",
+            "simpleIncome": "Family of 4: about $46,800 or less."
+          },
+          "benefits": "Covers past-due water/sewer bills",
+          "howToApply": "Apply at compass.state.pa.us",
+          "phone": "877-395-8930",
+          "website": "https://www.pa.gov",
+          "season": "While funding lasts"
+        },
+        {
+          "id": "pa-cap",
+          "name": "Pennsylvania Customer Assistance Programs (CAP)",
+          "type": "energy",
+          "description": "Reduced monthly payments based on your income",
+          "simpleExplanation": "Your utility company makes your bill based on what you can actually afford, not the full amount. And they forgive the rest over time.",
+          "eligibility": {
+            "income": "At or below 150% FPL",
+            "simpleIncome": "Family of 4: about $46,800 or less."
+          },
+          "benefits": "Reduced bill based on income; arrears forgiveness",
+          "howToApply": "Contact your utility company directly",
+          "phone": "See your utility bill",
+          "website": "https://www.puc.pa.gov/filing-resources/issues-laws-regulations/customer-assistance-programs-caps/",
+          "season": "Year-round"
+        }
+      ]
+    },
+    "SC": {
+      "stateName": "South Carolina",
+      "disconnectionProtection": {
+        "hasWinterMoratorium": false,
+        "details": "No statewide moratorium. Advance notice required.",
+        "simpleExplanation": "No winter shutoff ban. They must tell you before shutting off service."
+      },
+      "programs": [
+        {
+          "id": "sc-liheap",
+          "name": "South Carolina LIHEAP",
+          "type": "energy",
+          "description": "Energy bill assistance",
+          "simpleExplanation": "Free help paying your energy bill in South Carolina.",
+          "eligibility": {
+            "income": "At or below 150% FPL",
+            "simpleIncome": "Family of 4: about $46,800 or less."
+          },
+          "benefits": "$100 - $400",
+          "howToApply": "Apply through your local Community Action Agency",
+          "phone": "See local agency",
+          "website": "https://www.sccaa.net",
+          "season": "October - May"
+        }
+      ]
+    },
+    "TN": {
+      "stateName": "Tennessee",
+      "disconnectionProtection": {
+        "hasWinterMoratorium": false,
+        "details": "No statewide moratorium. TVA-served utilities may have their own policies.",
+        "simpleExplanation": "No winter shutoff ban statewide, but your local utility might have its own rules."
+      },
+      "programs": [
+        {
+          "id": "tn-liheap",
+          "name": "Tennessee LIHEAP",
+          "type": "energy",
+          "description": "Energy bill help for Tennessee families",
+          "simpleExplanation": "Free money for your energy bill.",
+          "eligibility": {
+            "income": "At or below 150% FPL",
+            "simpleIncome": "Family of 4: about $46,800 or less."
+          },
+          "benefits": "$200 - $600",
+          "howToApply": "Contact your local THDA office",
+          "phone": "See local office",
+          "website": "https://thda.org/help-for-homeowners/liheap",
+          "season": "October - March"
+        }
+      ]
+    },
+    "TX": {
+      "stateName": "Texas",
+      "disconnectionProtection": {
+        "hasWinterMoratorium": false,
+        "details": "No statewide moratorium. ERCOT-area utilities have additional notification requirements. Utilities cannot disconnect when a heat advisory is in effect. Medical certificates can prevent disconnection for up to 63 days.",
+        "simpleExplanation": "Texas doesn't ban winter shutoffs, but they can't shut you off during extreme heat. A doctor's note can protect you for about 2 months."
+      },
+      "programs": [
+        {
+          "id": "tx-liheap",
+          "name": "Texas LIHEAP (CEAP)",
+          "type": "energy",
+          "description": "Comprehensive Energy Assistance Program for Texas families",
+          "simpleExplanation": "Free help paying your energy bill in Texas. Can help with heating AND cooling.",
+          "eligibility": {
+            "income": "At or below 150% FPL",
+            "simpleIncome": "Family of 4: about $46,800 or less."
+          },
+          "benefits": "$1 - $12,300 (varies widely); crisis up to $2,400",
+          "howToApply": "Apply through your local Community Action Agency",
+          "phone": "1-877-399-8939",
+          "website": "https://www.tdhca.texas.gov/programs/liheap",
+          "season": "Year-round"
+        },
+        {
+          "id": "tx-lite-up",
+          "name": "Texas Lite-Up Program",
+          "type": "energy",
+          "description": "Electric bill discount for ERCOT-area customers",
+          "simpleExplanation": "A discount on your electric bill if you live in an area where you can choose your electric provider.",
+          "eligibility": {
+            "income": "At or below 150% FPL",
+            "simpleIncome": "Family of 4: about $46,800 or less."
+          },
+          "benefits": "10-20% discount on monthly electric bill",
+          "howToApply": "Apply through your electric provider or local agency",
+          "phone": "1-866-454-8387",
+          "website": "https://www.puc.texas.gov/consumer/lowincome/Assist.aspx",
+          "season": "Year-round"
+        },
+        {
+          "id": "tx-austin-cap",
+          "name": "Austin Energy CAP Discounts",
+          "type": "energy",
+          "description": "Utility discounts for Austin residents",
+          "simpleExplanation": "If you live in Austin, you can get discounts on electric, water, and wastewater bills.",
+          "eligibility": {
+            "income": "Participate in SNAP, Medicaid, SSI, or other assistance programs",
+            "simpleIncome": "If you're on government assistance, you likely qualify."
+          },
+          "benefits": "Discounts on electric, water, and wastewater services",
+          "howToApply": "Call 855-319-6630 or download application from Austin Energy",
+          "phone": "855-319-6630",
+          "website": "https://austinenergy.com/ae/residential/your-bill/customer-assistance",
+          "season": "Year-round"
+        }
+      ]
+    },
+    "VA": {
+      "stateName": "Virginia",
+      "disconnectionProtection": {
+        "hasWinterMoratorium": false,
+        "details": "No blanket winter moratorium. Utilities cannot disconnect when the temperature is below 32°F or forecast to be within 24 hours.",
+        "simpleExplanation": "No full winter ban, but they can't shut you off when it's freezing (below 32°F) or about to be."
+      },
+      "programs": [
+        {
+          "id": "va-liheap",
+          "name": "Virginia Energy Assistance Program",
+          "type": "energy",
+          "description": "Energy bill help for Virginia families",
+          "simpleExplanation": "Free money for your energy bills in Virginia.",
+          "eligibility": {
+            "income": "At or below 150% FPL",
+            "simpleIncome": "Family of 4: about $46,800 or less."
+          },
+          "benefits": "$200 - $600",
+          "howToApply": "Apply through your local Department of Social Services",
+          "phone": "See local DSS",
+          "website": "https://www.dss.virginia.gov/benefit/ea/",
+          "season": "November - April"
+        }
+      ]
+    },
+    "WA": {
+      "stateName": "Washington",
+      "disconnectionProtection": {
+        "hasWinterMoratorium": true,
+        "details": "Washington prohibits disconnection November 15 through March 15 for low-income customers who contact the utility and request a payment plan.",
+        "simpleExplanation": "From mid-November to mid-March, low-income customers can't be shut off if they call their utility and set up a payment plan."
+      },
+      "programs": [
+        {
+          "id": "wa-liheap",
+          "name": "Washington LIHEAP",
+          "type": "energy",
+          "description": "Energy assistance for Washington families",
+          "simpleExplanation": "Free help paying your energy bill in Washington.",
+          "eligibility": {
+            "income": "At or below 150% FPL",
+            "simpleIncome": "Family of 4: about $46,800 or less."
+          },
+          "benefits": "$200 - $1,000",
+          "howToApply": "Apply through your local Community Action Agency",
+          "phone": "See local agency",
+          "website": "https://www.commerce.wa.gov/growing-the-economy/energy/low-income-home-energy-assistance/",
+          "season": "October - June"
+        }
+      ]
+    },
+    "WI": {
+      "stateName": "Wisconsin",
+      "disconnectionProtection": {
+        "hasWinterMoratorium": true,
+        "details": "Wisconsin law prohibits all residential gas and electric utility disconnections from November 1 through April 15, regardless of income. This is one of the strongest protections in the country.",
+        "simpleExplanation": "Wisconsin has one of the best protections: from November 1 to April 15, NO ONE can have their gas or electric shut off, no matter what. It's the law."
+      },
+      "programs": [
+        {
+          "id": "wi-wheap",
+          "name": "Wisconsin WHEAP",
+          "type": "energy",
+          "description": "Home Energy Assistance for Wisconsin residents",
+          "simpleExplanation": "Free money to help pay your heating bill in Wisconsin.",
+          "eligibility": {
+            "income": "At or below 60% state median income",
+            "simpleIncome": "Family of 4: about $50,000 or less."
+          },
+          "benefits": "$200 - $1,200",
+          "howToApply": "Apply at your local energy assistance agency or homeenergyplus.wi.gov",
+          "phone": "1-866-432-8947",
+          "website": "https://homeenergyplus.wi.gov",
+          "season": "October - May"
+        }
+      ]
+    },
+    "DC": {
+      "stateName": "District of Columbia",
+      "disconnectionProtection": {
+        "hasWinterMoratorium": true,
+        "details": "DC prohibits disconnection of heating service November 1 through March 31 for all residential customers.",
+        "simpleExplanation": "From November to March, nobody in DC can have their heat shut off."
+      },
+      "programs": [
+        {
+          "id": "dc-liheap",
+          "name": "DC LIHEAP",
+          "type": "energy",
+          "description": "Energy assistance for DC residents",
+          "simpleExplanation": "Free money to help pay your energy bill in DC. You can get up to $1,800!",
+          "eligibility": {
+            "income": "See DC income guidelines — relatively generous (e.g., $118,926 for family of 4)",
+            "simpleIncome": "DC has very generous income limits. A family of 4 making up to about $118,000 can qualify."
+          },
+          "benefits": "$200 - $1,800; emergency assistance up to $500",
+          "howToApply": "Call 311 to schedule an appointment at a DOEE Energy Center",
+          "phone": "311 or (202) 737-4404",
+          "website": "https://doee.dc.gov/liheap",
+          "season": "Year-round (FY runs October - September)"
+        }
+      ]
+    }
+  },
+  "additional_resources": [
+    {
+      "id": "211",
+      "name": "Dial 2-1-1",
+      "description": "A nationwide hotline that connects you to local help including utility assistance, food, housing, and more.",
+      "simpleExplanation": "Pick up your phone and dial 2-1-1. A real person will help you find local programs to help with your bills.",
+      "phone": "211",
+      "website": "https://www.211.org"
+    },
+    {
+      "id": "salvation-army",
+      "name": "Salvation Army Utility Assistance",
+      "description": "Local Salvation Army offices often provide emergency utility bill assistance.",
+      "simpleExplanation": "Your local Salvation Army may be able to help pay an emergency bill.",
+      "phone": "See local Salvation Army",
+      "website": "https://www.salvationarmyusa.org"
+    },
+    {
+      "id": "catholic-charities",
+      "name": "Catholic Charities",
+      "description": "Provides emergency financial assistance including utility bill help regardless of religion.",
+      "simpleExplanation": "Catholic Charities helps people of all backgrounds with emergency bills. You don't have to be Catholic.",
+      "phone": "See local office",
+      "website": "https://www.catholiccharitiesusa.org"
+    },
+    {
+      "id": "united-way",
+      "name": "United Way",
+      "description": "Connects you to local financial assistance including utility help.",
+      "simpleExplanation": "United Way helps connect you to local programs that can help pay your bills.",
+      "phone": "211",
+      "website": "https://www.unitedway.org"
+    },
+    {
+      "id": "modest-needs",
+      "name": "Modest Needs",
+      "description": "Provides Self-Sufficiency Grants to help with emergency expenses including utility bills.",
+      "simpleExplanation": "If you're working but had a surprise expense, Modest Needs can give you a grant to cover your utility bill.",
+      "phone": "See website",
+      "website": "https://www.modestneeds.org"
+    }
+  ]
+}
